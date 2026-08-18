@@ -1,0 +1,26 @@
+{
+  "name": "wechat-mp-scaffold",
+  "version": "1.0.0",
+  "description": "A lightweight CLI tool to quickly scaffold WeChat Mini Program projects with common modules built-in.",
+  "main": "index.js",
+  "bin": {
+    "wechat-mp-scaffold": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "mini-program",
+    "scaffold",
+    "cli",
+    "template"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
